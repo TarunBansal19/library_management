@@ -1,0 +1,27 @@
+{
+  "name": "folio-reading-room",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun --watch server/index.js",
+    "build": "bun scripts/build.js",
+    "start": "bun server/index.js",
+    "test": "bun test server/workflows.test.js",
+    "coordinator": "bun scripts/coordinator.js",
+    "db:generate": "prisma generate",
+    "db:migrate": "bun scripts/migrate.js",
+    "postinstall": "prisma generate"
+  },
+  "dependencies": {
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "lucide-react": "0.468.0",
+    "@electric-sql/pglite": "0.4.1",
+    "@fontsource-variable/geist": "5.3.0",
+    "@prisma/client": "6.19.3",
+    "@fontsource/instrument-serif": "5.2.8"
+  },
+  "devDependencies": {
+    "prisma": "6.19.3"
+  }
+}

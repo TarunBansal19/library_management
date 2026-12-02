@@ -1,0 +1,167 @@
+[
+  {
+    "id": "the-great-gatsby",
+    "title": "The Great Gatsby",
+    "author": "F. Scott Fitzgerald",
+    "genre": "Fiction",
+    "description": "On Long Island one summer, Nick Carraway falls into the orbit of his mysterious neighbour Jay Gatsby. Behind Gatsby’s glittering parties lies a wish to recover a love that time has changed.",
+    "year": 1925,
+    "cover": "/covers/the-great-gatsby.webp",
+    "copies": 3,
+    "available": 3
+  },
+  {
+    "id": "pride-and-prejudice",
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "genre": "Fiction",
+    "description": "Elizabeth Bennet and Fitzwilliam Darcy get off to a memorably bad start. Their second impressions unfold through country dances, family visits and the letters that upset everything Elizabeth thinks she knows.",
+    "year": 1813,
+    "cover": "/covers/pride-and-prejudice.webp",
+    "copies": 4,
+    "available": 4
+  },
+  {
+    "id": "moby-dick",
+    "title": "Moby-Dick",
+    "author": "Herman Melville",
+    "genre": "Adventure",
+    "description": "Seeking work at sea, Ishmael joins the crew of the Pequod. As the ship crosses the world’s oceans, Captain Ahab draws his sailors into a relentless pursuit of the white whale.",
+    "year": 1851,
+    "cover": "/covers/moby-dick.webp",
+    "copies": 2,
+    "available": 2
+  },
+  {
+    "id": "the-secret-garden",
+    "title": "The Secret Garden",
+    "author": "Frances Hodgson Burnett",
+    "genre": "Fiction",
+    "description": "An unfamiliar house on the Yorkshire moors holds little comfort for Mary Lennox. A robin, a key and an overgrown garden draw her into a friendship that changes the household.",
+    "year": 1911,
+    "cover": "/covers/the-secret-garden.webp",
+    "copies": 3,
+    "available": 3
+  },
+  {
+    "id": "frankenstein",
+    "title": "Frankenstein",
+    "author": "Mary Shelley",
+    "genre": "Fiction",
+    "description": "Victor Frankenstein brings a creature to life and flees from what he has made. Pursued across Europe and into the Arctic, creator and creation each tell their side of an extraordinary history.",
+    "year": 1818,
+    "cover": "/covers/frankenstein.webp",
+    "copies": 2,
+    "available": 0
+  },
+  {
+    "id": "the-hound-of-the-baskervilles",
+    "title": "The Hound of the Baskervilles",
+    "author": "Arthur Conan Doyle",
+    "genre": "Mystery",
+    "description": "A death on Dartmoor brings Dr Watson to an isolated house where the Baskerville family lives under a long shadow. Holmes must decide what lies behind the cries heard across the moor.",
+    "year": 1902,
+    "cover": "/covers/the-hound-of-the-baskervilles.webp",
+    "copies": 2,
+    "available": 2
+  },
+  {
+    "id": "anne-of-green-gables",
+    "title": "Anne of Green Gables",
+    "author": "L. M. Montgomery",
+    "genre": "Fiction",
+    "description": "The Cuthberts expect a boy to help on their Prince Edward Island farm. Instead, Anne Shirley arrives with a vast imagination, a talent for getting into scrapes and a longing for a home.",
+    "year": 1908,
+    "cover": "/covers/anne-of-green-gables.webp",
+    "copies": 3,
+    "available": 3
+  },
+  {
+    "id": "around-the-world-in-eighty-days",
+    "title": "Around the World in Eighty Days",
+    "author": "Jules Verne",
+    "genre": "Adventure",
+    "description": "A wager at a London club sets Phileas Fogg and his valet Passepartout racing east by rail and steamer. Timetables, chance encounters and a persistent detective keep the outcome in doubt.",
+    "year": 1872,
+    "cover": "/covers/around-the-world-in-eighty-days.webp",
+    "copies": 2,
+    "available": 2
+  },
+  {
+    "id": "alices-adventures-in-wonderland",
+    "title": "Alice’s Adventures in Wonderland",
+    "author": "Lewis Carroll",
+    "genre": "Fantasy",
+    "description": "Following a white rabbit leads Alice into a country where size, language and the rules of a tea party are all delightfully unreliable.",
+    "year": 1865,
+    "cover": "/covers/alices-adventures-in-wonderland.webp",
+    "copies": 3,
+    "available": 3
+  },
+  {
+    "id": "narrative-of-the-life-of-frederick-douglass",
+    "title": "Narrative of the Life of Frederick Douglass",
+    "author": "Frederick Douglass",
+    "genre": "Nonfiction",
+    "description": "Born into slavery in Maryland, Frederick Douglass recounts the struggle to learn to read and the choices that led him to freedom. His first autobiography also records the lives of the people who shaped his early years.",
+    "year": 1845,
+    "cover": "/covers/narrative-of-the-life-of-frederick-douglass.webp",
+    "copies": 2,
+    "available": 2
+  },
+  {
+    "id": "treasure-island",
+    "title": "Treasure Island",
+    "author": "Robert Louis Stevenson",
+    "genre": "Adventure",
+    "description": "A map hidden in a sea chest sends Jim Hawkins aboard the Hispaniola. Beyond the next headland wait buried treasure, divided loyalties and the resourceful Long John Silver.",
+    "year": 1883,
+    "cover": "/covers/treasure-island.webp",
+    "copies": 3,
+    "available": 3
+  },
+  {
+    "id": "the-mysterious-affair-at-styles",
+    "title": "The Mysterious Affair at Styles",
+    "author": "Agatha Christie",
+    "genre": "Mystery",
+    "description": "When the mistress of Styles Court dies suddenly, the household offers plenty of suspects. Hercule Poirot attends to the smallest contradictions in his first published investigation.",
+    "year": 1920,
+    "cover": "/covers/the-mysterious-affair-at-styles.webp",
+    "copies": 2,
+    "available": 2
+  },
+  {
+    "id": "the-wind-in-the-willows",
+    "title": "The Wind in the Willows",
+    "author": "Kenneth Grahame",
+    "genre": "Fantasy",
+    "description": "Mole ventures beyond his front door and finds Rat, Badger and the irrepressible Toad. Their adventures move between the quiet riverbank, the Wild Wood and the open road.",
+    "year": 1908,
+    "cover": "/covers/the-wind-in-the-willows.webp",
+    "copies": 2,
+    "available": 2
+  },
+  {
+    "id": "walden",
+    "title": "Walden",
+    "author": "Henry David Thoreau",
+    "genre": "Nonfiction",
+    "description": "In a small house beside Walden Pond, Thoreau takes stock of what a life requires. The changing seasons frame observations on work, solitude, neighbours and the natural world.",
+    "year": 1854,
+    "cover": "/covers/walden.webp",
+    "copies": 2,
+    "available": 2
+  },
+  {
+    "id": "jane-eyre",
+    "title": "Jane Eyre",
+    "author": "Charlotte Brontë",
+    "genre": "Fiction",
+    "description": "A young governess takes a position at Thornfield Hall. Her growing attachment to its owner tests her independence as unsettling sounds and guarded secrets disturb the house.",
+    "year": 1847,
+    "cover": "/covers/jane-eyre.webp",
+    "copies": 3,
+    "available": 3
+  }
+]

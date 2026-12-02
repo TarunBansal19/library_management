@@ -1,0 +1,117 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Title {
+  id          String @id
+  title       String
+  author      String
+  genre       String
+  description String @default("")
+  year        Int?
+  cover       String?
+  position    Int @default(1000)
+  copies      Copy[]
+  saved       Saved[]
+  @@map("titles")
+}
+
+model Copy {
+  id          String @id
+  titleId     String @map("title_id")
+  circulating Boolean @default(true)
+  title       Title @relation(fields: [titleId], references: [id])
+  loans       Loan[]
+  @@map("copies")
+}
+
+model Member {
+  id           String @id
+  name         String
+  email        String @unique
+  passwordHash String @map("password_hash")
+  coordinator  Boolean @default(false)
+  sessions     Session[]
+  saved        Saved[]
+  loans        Loan[]
+  donations    Donation[]
+  offers       Offer[]
+  proposals    Proposal[]
+  @@map("members")
+}
+
+model Session {
+  token    String @id
+  memberId String @map("member_id")
+  expires  DateTime @db.Timestamptz
+  member   Member @relation(fields: [memberId], references: [id])
+  @@map("sessions")
+}
+
+model Saved {
+  memberId String @map("member_id")
+  titleId  String @map("title_id")
+  member   Member @relation(fields: [memberId], references: [id])
+  title    Title @relation(fields: [titleId], references: [id])
+  @@id([memberId, titleId])
+  @@map("saved")
+}
+
+model Loan {
+  id       String @id
+  copyId   String @map("copy_id")
+  memberId String @map("member_id")
+  status   String
+  created  DateTime @default(now()) @db.Timestamptz
+  issued   DateTime? @db.Timestamptz
+  due      DateTime? @db.Timestamptz
+  returned DateTime? @db.Timestamptz
+  member   Member @relation(fields: [memberId], references: [id])
+  copy     Copy @relation(fields: [copyId], references: [id])
+  @@map("loans")
+}
+
+model Donation {
+  id        String @id
+  memberId  String @map("member_id")
+  title     String
+  author    String
+  genre     String
+  condition String
+  note      String
+  status    String @default("pending")
+  created   DateTime @default(now()) @db.Timestamptz
+  member    Member @relation(fields: [memberId], references: [id])
+  @@map("donations")
+}
+
+model Offer {
+  id        String @id
+  memberId  String @map("member_id")
+  title     String
+  author    String
+  wanted    String
+  condition String
+  status    String @default("open")
+  created   DateTime @default(now()) @db.Timestamptz
+  member    Member @relation(fields: [memberId], references: [id])
+  proposals Proposal[]
+  @@map("offers")
+}
+
+model Proposal {
+  id       String @id
+  offerId  String @map("offer_id")
+  memberId String @map("member_id")
+  book     String
+  status   String @default("requested")
+  created  DateTime @default(now()) @db.Timestamptz
+  member   Member @relation(fields: [memberId], references: [id])
+  offer    Offer @relation(fields: [offerId], references: [id])
+  @@map("proposals")
+}
